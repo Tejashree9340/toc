@@ -1,0 +1,6 @@
+{
+  "name": "Automata Road Trip",
+  "description": "An interactive Theory of Computation simulation teaching DFA, ε-NFA, regular expressions, and PDA as a car driving through a map of towns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
